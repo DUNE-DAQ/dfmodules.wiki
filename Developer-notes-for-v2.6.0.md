@@ -10,7 +10,9 @@ Things that I suspect that we will need to take care of and should probably star
 
 To-do:
 1. Sketch out the modules that we want to use inside the DF App.
+1. Provide serialization for DataRequests and Fragments.
+1. Provide sample HDF5 file from a MiniDAQ test to Offline folks.
 
 Some possible forward-looking ideas (to be discussed before we start any work on these):
 1. Investigate long-window readout as a hook to start thinking about storing data in TimeSlices instead of TriggerRecords?
-1. Play around with distributed event building?
+1. Investigate distributed event building?
