@@ -1,4 +1,4 @@
-11-Mar-2021, KAB: Some notes on Dataflow topics for v2.6.0
+16-Mar-2021, KAB: Some notes on Dataflow topics for v2.6.0
 
 Questions to ask:
 1. Will we need to read fragment-like data out of the Trigger App to store it in the TriggerRecords?  Better said, will we need to store the Timing TPs that happened around the time of the trigger in the TriggerRecord?
@@ -18,3 +18,6 @@ To-do:
 Some possible forward-looking ideas (to be discussed before we start any work on these):
 1. Investigate long-window readout as a hook to start thinking about storing data in TimeSlices instead of TriggerRecords?
 1. Investigate distributed event building?
+
+Cleanup tasks
+1. Make use of generated configuration objects in unit tests.
