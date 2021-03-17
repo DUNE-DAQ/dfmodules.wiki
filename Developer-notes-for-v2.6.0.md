@@ -8,6 +8,8 @@ Questions to ask:
 
 Things that I suspect that we will need to take care of and should probably start talking about soon:
 1. Work together with Software Coordination and Offline folks to make the _dataformats_ package available to both online and offline.
+1. When running with the TDE in a separate process from the Readout and Dataflow modules, there are still warning messages from the 'trig' process about being unable to push TimeSync messages onto the appropriate queue.  I most recently saw this when I stopped the 'trig' process before the RUDF process.  This needs to be worked out.
+1. We probably also need to work out how to handle TimeSync resets (or non-resets) and the 2nd, 3rd, etc. run start within a given session of the DAQ.
 
 To-do:
 1. Sketch out the modules that we want to use inside the DF App.
