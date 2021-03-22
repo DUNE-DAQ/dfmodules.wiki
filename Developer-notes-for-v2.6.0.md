@@ -1,4 +1,4 @@
-16-Mar-2021, KAB: Some notes on Dataflow topics for v2.6.0
+21-Mar-2021, KAB: Some notes on Dataflow topics for v2.6.0
 
 Questions to ask:
 1. Will we need to read fragment-like data out of the Trigger App to store it in the TriggerRecords?  Better said, will we need to store the Timing TPs that happened around the time of the trigger in the TriggerRecord?
@@ -13,7 +13,6 @@ Things that I suspect that we will need to take care of and should probably star
 1. Provide a sample HDF5 file from a MiniDAQ test to Offline folks.  It would be nice to use as much real DAQ and CE electronics in this test as possible.  That will provide some motivation for us to describe the lower-level data format details, and provide an opportunity for offline folks to ask questions about that.
 
 To-do:
-1. Sketch out the modules that we want to use inside the DF App.
 1. Provide serialization for DataRequests and Fragments.
 1. Discuss whether we can/should provide system configuration information in raw-data-file-metadata information that we provide to offline.
 
