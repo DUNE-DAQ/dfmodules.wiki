@@ -15,9 +15,10 @@ For the HD DataSelection system, component_id[0] could contain special values fo
 For the translation of ComponentRequests to Readout entity in the RequestGenerator, the map could contain the minimal amount of granularity that is needed.  For example, if DataLinkHandler #9238 is handling the readout of the TPC for APA 67, Link 2, then any ComponentRequest that has [ComponentType == TPC, component_id[0] == 67, component_id[1] == 2] would get sent to that DLH, independent of whether component_ids 2 or greater are specified in the request.
 
 For the mapping of ComponentRequst/GeoID to HDF5 Groups and DataSets, I think that we will want a somewhat static mapping of component identifier levels to names, based on Component Type.  So, for the HD TPC,
-* the value in component_id[0] gets appended to string "APA" and that becomes an HDF5 Group
-* the value in component_id[0] gets appended to string "Link" and that becomes an HDF5 Group/DataSet
+* the value in component_id[0] would get appended to string "APA" and the resulting string would become the name of an HDF5 Group
+* the value in component_id[0] would get appended to string "Link" and the resulting string would become the name of an HDF5 Group/DataSet
 * etc.
+
 We will have to learn the right names to use for other types of detectors.
 
 Back to the DataSelection readout, a question:  What would we want the Group/DataSet names to look like for TAs and TCs?
@@ -29,6 +30,8 @@ Back to the DataSelection readout, a question:  What would we want the Group/Dat
          * Link01
    * TriggerRecordHeader
 
+
+***
 
 14-Apr-2021, KAB
 
