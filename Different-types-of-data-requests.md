@@ -3,7 +3,7 @@
 A possibly extreme way to handle different types of detectors/readout/components in GeoID is to make the granularity dynamic...
 
 GeoID:
-* component type or readout type (probably not detector type)
+* _component type_ or _readout type_ (probably not _detector type_)
    * enum(?) with values for TPC, PDS, DataSelection, etc.
 * [short] number of levels of granularity contained in this ID
 * [array of short] component identifiers at the different levels of granularity
