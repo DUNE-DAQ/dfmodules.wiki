@@ -1,6 +1,6 @@
 21-Apr-2021, KAB
 
-A possibly extreme way to handle different types of detectors/readout/components in GeoID is to make the granularity dynamic...
+A possibly extreme way to handle different types of detectors/readout/components in GeoID is to make the granularity dynamic.  This could address the desire to make a change now that may reduce the probability of needing to make more changes later.  It could also dodge the need to pick granularity names that are generic enough to handle very different types of detectors/readout.
 
 GeoID:
 * _component type_ or _readout type_ (probably not _detector type_)
