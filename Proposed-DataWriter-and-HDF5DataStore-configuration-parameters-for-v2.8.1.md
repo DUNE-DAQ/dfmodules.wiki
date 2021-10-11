@@ -7,6 +7,16 @@ Changes to support this mode are on the kbiery/HDF5WriteForColdboxes branches in
 There are command-line options to mdapp_multrun_gen.py for controlling the output directory and for controlling the file prefix and operational environment.
 
 ```
+# relevant mdapp_multiru_gen command-line options
+  -o, --output-path PATH          [default: .]
+
+  --op-env TEXT                   Operational environment - used for raw data
+                                  filename prefix and HDF5 Attribute inside
+                                  the files  [default: swtest]
+```
+
+```
+# proposed configuration paramters
 {
   "data": {
     "data_storage_prescale": 1,  # prescales the writing of the TRs (used only for long DAQ stability tests)
