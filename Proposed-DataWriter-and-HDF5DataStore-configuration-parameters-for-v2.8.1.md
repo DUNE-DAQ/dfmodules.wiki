@@ -1,3 +1,11 @@
+11-Oct-2021, KAB
+
+This page has the proposed configuration parameters for writing HDF5 files in dunedaq-v2.8.1 (shown below).
+
+Changes to support this mode are on the kbiery/HDF5WriteForColdboxes branches in the _dfmodules_ and _minidaqapp_ repositories.
+
+There are command-line options to mdapp_multrun_gen.py for controlling the output directory and for controlling the file prefix and operational environment.
+
 ```
 {
   "data": {
