@@ -15,6 +15,8 @@ In these code changes, there are command-line options to mdapp_multrun_gen.py fo
                                   the files  [default: swtest]
 ```
 
+The "version" number isn't used for anything other than being copied into an HDF5 Attribute. The idea was to give readers of the raw data files an indicator that something changed in the way that the HDF5 Groups and DataSets are named and/or organized. Currently, it can not be set from the mdapp_multru_gen command line, but we could change that, if needed.
+
 ```
 # proposed configuration paramters
 {
