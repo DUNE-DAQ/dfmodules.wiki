@@ -1,6 +1,6 @@
 12-Oct-2021, KAB
 
-&#x1F53A;Somewhat important question:&#x1F53A; do we want to add the run number somewhere in the HDF5 Group/DataSet path?  
+&#x1F53A;A somewhat important question:&#x1F53A; do we want to add the run number somewhere in the HDF5 Group/DataSet path?  
 
 This page has the proposed configuration parameters for writing HDF5 files in dunedaq-v2.8.1 (shown below).
 
