@@ -47,6 +47,14 @@ The "version" number isn't used for anything other than being copied into an HDF
             "region_name_prefix": "Region"
           },
           {
+            "detector_group_name": "NDLArTPC",  # name that will appear as an HDF5 Group in the data file
+            "detector_group_type": "NDLArTPC",  # keyword for set of params; needs to match StorageKey::DataRecordGroupType
+            "digits_for_element_number": 2,
+            "digits_for_region_number": 3,
+            "element_name_prefix": "Element",
+            "region_name_prefix": "Region"
+          },
+          {
             "detector_group_name": "Trigger",  # name that will appear as an HDF5 Group in the data file
             "detector_group_type": "Trigger",  # keyword for set of params; needs to match StorageKey::DataRecordGroupType
             "digits_for_element_number": 2,
